@@ -68,11 +68,13 @@ Insert fit (measured bases): bore = measured diameter + 0.30 mm, so a split TPU 
 
 ## Mast interface, and heights
 
-Everything from the guard rim up is the earlier mast geometry, translated up by 24 mm with the taller column. The distance from the SMA face to the mast deck is unchanged, so the same 10 cm RG316 jumper still works.
+Everything from the guard rim up on the original v4.1 enclosed mast is the earlier mast geometry, translated up by 24 mm with the taller Field Roost column.
 
-On the earlier, shorter column the desk heights were: radio jack face 135 mm, deck 183 / 186.5 mm, collar top 218.5 mm, top with an NA-771 about 572 mm, top with an RH789 at full length about 1005 mm. Add 24 mm to each of those for the current column (the jack face at 159 mm matches that translation).
+The recommended mast is now the **v4.4 Option B open-front mast** (`rtlsdr_v4_4_mast_open_front.stl`), print-proven in PLA on 2026-12-01. It keeps the same skirt, M4 ears, conical seat, deck bulkhead hole, collar and inserts, but the cage is 40 mm taller (49 → 89 mm; 76 mm face-to-face) and the +x face is an open C-shroud. A 6 in / 15 cm RG316 SMA female-bulkhead to SMA male jumper, straight or right-angle, is the proven fit. Raising the antenna 40 mm on the Field Roost drops the tip-over angle by about 2.6° with an NA-771 (~34°) and about 1.7° with a 108 cm whip (~27°), still at or a little better than v4.2.
 
-Mast details that did not change: cage 49 mm tall (guard top to deck) with peaked windows; deck 3.5 mm thick, Ø 6.6 mm hole and an 8.3 mm AF hex pocket (about 2 mm of panel for the thread); collar Ø 29 mm OD, Ø 22 mm bore, 32 mm tall, with a vertical slit and two zip-tie grooves.
+On the earlier, shorter column with the v4.1 mast the desk heights were: radio jack face 135 mm, deck 183 / 186.5 mm, collar top 218.5 mm, top with an NA-771 about 572 mm, top with an RH789 at full length about 1005 mm. Add 24 mm to each of those for the current Field Roost column (the jack face at 159 mm matches that translation). Add another 40 mm above the deck for the v4.4 mast.
+
+Unchanged interface details on both masts: deck 3.5 mm thick, Ø 6.6 mm hole and an 8.3 mm AF hex pocket (about 2 mm of panel for the thread); collar Ø 29 mm OD, Ø 22 mm bore, 32 mm tall, with a vertical slit and two zip-tie grooves. The v4.1 enclosed mast still has a 49 mm cage with peaked windows; use it only if you already printed it or you have a short dual-right-angle jumper.
 
 ## Leg latch (Field Roost)
 
@@ -86,7 +88,7 @@ Please check these with calipers if you can, and open an issue if yours differ.
 - **RTL-SDR V4 USB-C plug thickness: 10 mm.** Width is 18.33 mm, measured. If your plug is thicker than 10 mm, say so — the passage may need to grow.
 - **Airspy USB-A female extension end: 12 × 20 × 40 mm.** A shorter end still fits; a longer or fatter one may not take the 15–25 mm bend.
 - **Laptop lids:** 4–9 mm thick, and at least about 182 mm tall. Tip margins assume a 1.4 kg laptop with a 210 mm lid.
-- **Masses in the models:** NA-771 45 g with its centre of mass 35 % up its length; mast 39.1 g; TPU insert 7.3 g; RTL-SDR V4 30 g; Airspy Mini 21 g; USB-A female end about 12 g on the mounts (10 g in the earlier mast mass file); PETG 1.27, PLA 1.24, TPU 1.21 g/cm³; printed parts at 0.65 effective fill.
+- **Masses in the models:** NA-771 45 g with its centre of mass 35 % up its length; original v4.1 mast 39.1 g (the v4.4 Option B mast is about 45–59 g PETG); TPU insert 7.3 g; RTL-SDR V4 30 g; Airspy Mini 21 g; USB-A female end about 12 g on the mounts (10 g in the earlier mast mass file); PETG 1.27, PLA 1.24, TPU 1.21 g/cm³; printed parts at 0.65 effective fill.
 - **SRH789 insert** bore 11.4 mm and rib tips 9.8 mm are estimates.
 - **Right-angle SMA plugs** are taken as about 5–6 mm from the jack face to the cable axis. Bulkhead about 12 mm below the panel, 8 mm AF hex flange.
 

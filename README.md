@@ -19,7 +19,7 @@ The Field Roost is a folding desktop and field base with locking legs and tent-s
 ## Features
 
 - **One pocket, two radios.** The same print holds an RTL-SDR Blog V4 or an Airspy Mini. No sleeve, no adapter print.
-- **The mast takes the antenna load.** An SMA female–female bulkhead and a short right-angle RG316 jumper keep the whip's weight off the radio.
+- **The mast takes the antenna load.** An SMA female bulkhead and an RG316 jumper (at least 6 in / 15 cm, straight or right-angle) keep the whip's weight off the radio.
 - **Shared parts.** The Field Roost, Laptop Perch, and Phone Nest all use the same cross pocket and mast mount, so the mast and inserts you print once fit all three.
 - **Field-ready.** Locking folding legs and holes for tent pegs (≤ 5 mm) on the Field Roost.
 - **Cable-first.** Plug the USB cable on first, then lower the radio in from the top. The cable runs down a 31 mm open bay with generous bend room.
@@ -47,7 +47,7 @@ Both radios end up with their SMA face at the same height, under the mast.
 | **Field Roost** | Folding desktop / field stand with locking legs and tent-stake holes | [`models/field-roost/rtlsdr_v4_3_universal_stand_print.stl`](models/field-roost/rtlsdr_v4_3_universal_stand_print.stl) |
 | **Laptop Perch** | Hook that sits over a normal laptop lid (4–9 mm thick) | [`models/laptop-perch/`](models/laptop-perch/) (body, hook, TPU pads, knob) |
 | **Phone Nest** | Spring-band clip for phones 60–90 mm wide in a case, with a 90° indexed rotor and a 1/4-20 tripod nut | [`models/phone-nest/`](models/phone-nest/) (body, slider, rotor, pads, knob) |
-| **Mast + inserts** | Bolt-on antenna support, shared by every model | [`models/mast/antenna_mast.stl`](models/mast/antenna_mast.stl) plus one TPU insert |
+| **Mast + inserts** | Bolt-on antenna support, shared by every model. Print the v4.4 Option B open-front mast (print-proven 2026-12-01) | [`models/mast/rtlsdr_v4_4_mast_open_front.stl`](models/mast/rtlsdr_v4_4_mast_open_front.stl) plus one TPU insert |
 
 ## Print settings
 
@@ -68,7 +68,7 @@ Print **`rtlsdr_v4_3_universal_stand_print.stl`** for the Field Roost, not the `
 
 ## Bill of materials
 
-Hardware is modest: a few M4 bolts and nuts, optional tent pegs for the Field Roost, and for the mast an SMA female–female bulkhead plus a 10 cm right-angle RG316 jumper. The Laptop Perch and Phone Nest also need printed TPU pads and a thumbscrew knob; the Phone Nest uses two #64 rubber bands and a 1/4-20 trap nut for a tripod.
+Hardware is modest: a few M4 bolts and nuts, optional tent pegs for the Field Roost, and for the mast an RG316 SMA female-bulkhead to SMA male jumper at least 6 in / 15 cm (straight or right-angle; a separate SMA female–female bulkhead plus a 15–20 cm male-to-male jumper also works). The Laptop Perch and Phone Nest also need printed TPU pads and a thumbscrew knob; the Phone Nest uses two #64 rubber bands and a 1/4-20 trap nut for a tripod.
 
 Radios, antennas, and USB cables are not included. The full list, gram estimates, and cable notes (including Airspy Mini extension sizing) are in the **[parts list](docs/bom.md)**.
 
@@ -102,9 +102,9 @@ A zip of the v1.0 STLs is on the [Releases](https://github.com/kamakauzy/sdroost
 ![Phone Nest 3D-printed phone-clip SDR mount rotated to landscape, holding an Airspy Mini](images/phone-nest-landscape-airspy.png)
 ![Phone Nest exploded view of the printed body, slider, rotor, TPU pads, and knob](images/phone-nest-exploded.png)
 
-**Mast and inserts** — the mast itself is unchanged from the earlier stand; the previews with a complete radio show that older, shorter column:
+**Mast and inserts** — print the v4.4 Option B open-front mast. The older gallery shots show the shorter v4.1 enclosed mast on the earlier column:
 
-![SDRoost bolt-on antenna mast with SMA bulkhead and a short RG316 jumper](images/mast-detail.png)
+![v4.4 Option B open-front antenna mast, print-proven 2026-12-01](models/mast/preview_v4_4_iso.png)
 ![TPU antenna grip inserts for Nagoya NA-771, Diamond RH789 BNC, and Diamond SRH789 SMA](images/mast-inserts.png)
 
 ## FAQ
@@ -123,7 +123,7 @@ No. The Field Roost, Laptop Perch, and Phone Nest all use the same cross pocket.
 
 ### What antennas are supported?
 
-Swap-in TPU grip inserts are included for the Nagoya NA-771, the Diamond RH789 (BNC), and the Diamond SRH789 / slim SMA whip. The mast takes an SMA female–female bulkhead and a short right-angle RG316 jumper (10 cm is the nominal length; 8–15 cm works). A BNC or SMA barrel adapter is used when the antenna's connector needs it. See the [parts list](docs/bom.md) for the exact adapters.
+Swap-in TPU grip inserts are included for the Nagoya NA-771, the Diamond RH789 (BNC), and the Diamond SRH789 / slim SMA whip. The recommended v4.4 Option B mast takes an RG316 SMA female-bulkhead to SMA male jumper at least 6 in / 15 cm, straight or right-angle (a 15–20 cm SMA-male to SMA-male jumper plus a separate SMA female–female bulkhead also works). A BNC or SMA barrel adapter is used when the antenna's connector needs it. See the [parts list](docs/bom.md) and the [mast README](models/mast/README.md) for the exact adapters and print settings.
 
 ### Can I clip this to a laptop or a phone?
 
@@ -155,4 +155,4 @@ SDRoost is an independent project and is not affiliated with RTL-SDR Blog, Airsp
 
 ## Source
 
-Parametric OpenSCAD is in each model folder. The Field Roost is `models/field-roost/rtlsdr_v4_3_universal_stand.scad`. The Laptop Perch and Phone Nest share `rtlsdr_universal_variants.scad` (set `vpart` to the part you want). The mast and inserts come from `models/mast/rtlsdr_v4_1_rugged_antenna_mast.scad` with `part = "mast"` or `part = "insert"`. Do not print the stand from the mast file — that is the older column. Print the Field Roost instead.
+Parametric OpenSCAD is in each model folder. The Field Roost is `models/field-roost/rtlsdr_v4_3_universal_stand.scad`. The Laptop Perch and Phone Nest share `rtlsdr_universal_variants.scad` (set `vpart` to the part you want). The recommended v4.4 Option B mast is `models/mast/rtlsdr_v4_4_mast_open_front.scad`. The original v4.1 enclosed mast and the inserts still come from `models/mast/rtlsdr_v4_1_rugged_antenna_mast.scad` with `part = "mast"` or `part = "insert"`. Do not print the stand from either mast file — that is the older column. Print the Field Roost instead.

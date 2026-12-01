@@ -61,10 +61,11 @@ The rotor is tall. Make sure it is well brimed and that the first layers have go
 
 ## Mast and inserts
 
-- **Mast** (`antenna_mast.stl`): PETG or ASA, printed upright with the skirt on the bed, no supports. 4 walls, 30 % gyroid. A **5 mm brim is recommended** because the part is tall on a 3 mm skirt. All main overhangs are 45° or less (seat chamfer, cone roof, peaked windows, lug notches, teardrop bolt holes). The only flat overhang is the 1.5 mm ring around the bulkhead hole. Size 60.6 × 38.6 × 96.5 mm, volume 36.18 cm³, about 39 g as printed.
+- **Mast, recommended** (`rtlsdr_v4_4_mast_open_front.stl`, v4.4 Option B): PETG preferred (PLA is fine indoors; PETG or ASA if it will sit in sun or heat). Print upright with the skirt on the bed, collar up, no supports. 0.2 mm layers, 4 walls, 30 % gyroid. A **5 mm brim is recommended** because the part is tall on a 3 mm skirt. All overhangs are 45° or less. Size 61 × 39 × 136.5 mm, volume 54.71 cm³, about 45–59 g PETG. Print-proven in PLA on 2026-12-01.
+- **Mast, original enclosed** (`antenna_mast.stl`): same orientation and settings. Size 60.6 × 38.6 × 96.5 mm, volume 36.18 cm³, about 39 g as printed. Tighter on jumper routing; use only if you already printed it or you have a short dual-right-angle jumper.
 - **Inserts:** TPU 95A, flange down on the bed, 3 walls, 30 % infill. PETG works but grips less. A TPU insert can be wrapped around the whip; a PETG insert has to slide down from the antenna tip. Volume 6.66 / 6.05 / 8.75 cm³ depending on the insert; about 7–10 g TPU (the NA-771 insert is about 7.3 g in the mass model).
 
-If you are editing the mast OpenSCAD, set `part = "mast"` or `part = "insert"` (and `ins = "na771"`, `"rh789_bnc"`, `"srh789_sma"`, or `"custom"`). Do not export or print the stand from that file. That stand is the older, shorter column. Use the Field Roost.
+If you are editing the recommended mast, use `models/mast/rtlsdr_v4_4_mast_open_front.scad` with `part = "mast"`. The inserts, and the original enclosed mast, still come from `rtlsdr_v4_1_rugged_antenna_mast.scad` (`part = "mast"` or `"insert"`, and `ins = "na771"`, `"rh789_bnc"`, `"srh789_sma"`, or `"custom"`). Do not export or print the stand from either mast file. That stand is the older, shorter column. Use the Field Roost.
 
 ## OpenSCAD (optional)
 

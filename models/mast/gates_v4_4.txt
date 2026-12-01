@@ -1,0 +1,15 @@
+v4.4 open-front mast gates 2026-11-28 11:49 CST
+
+PASS  rtlsdr_v4_4_mast_open_front.stl  shells 1/1  watertight True  nonmanifold 0
+      shell 0: 54.71 cm3 -> 1 robust body(ies) [1.2 mm neck rule], 1 solid region(s) [1.6 mm 3-D thickness rule], 6 layers with <1.2 mm necks
+
+check_capture.py: not run (single body, no print-in-place parts).
+
+Interface vs published v4.1 antenna_mast.stl (skirt on the bed):
+  z <= 14 mm (skirt, M4 ears, holes, conical seat): XOR = 0.000 mm3
+  Collar + deck, with v4.1 mast shifted +40 mm: XOR = 0.000 mm3
+  v4.1 hub vs this mast (installed at z_mb 122): overlap 0.000 mm3, min gap 0.300 mm
+  Field Roost v4.3 hub vs this mast (installed at z_mb 146): overlap 0.000 mm3, min gap 0.300 mm
+  Jumper envelope (RG316 2.6 mm + 1 mm all round, 15 mm bend, single-RA path): overlap 0.000 mm3, min gap 1.2 mm
+
+Volume 54.71 cm3 (v4.1 mast was 36.18 cm3). Print height 136.5 mm, footprint 60.6 x 38.6 mm.

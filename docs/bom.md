@@ -75,15 +75,15 @@ Fits phones **60–90 mm** wide in a case.
 
 | Item | Qty | Notes |
 |---|---|---|
-| `antenna_mast.stl` | 1 | About **39 g** PETG (36.18 cm³, about 39.1 g in the mass model) |
+| `rtlsdr_v4_4_mast_open_front.stl` (recommended, print-proven 2026-12-01) | 1 | About **45–59 g** PETG (54.71 cm³). The original enclosed `antenna_mast.stl` is about **39 g** (36.18 cm³) and is tighter on jumper routing. |
 | One insert: `antenna_insert_na771.stl`, `antenna_insert_rh789_bnc.stl`, or `antenna_insert_srh789_sma.stl` | 1 | About **7–10 g** TPU 95A (NA-771 insert about 7.3 g) |
 
 **Hardware**
 
 | Item | Qty | Spec |
 |---|---|---|
-| SMA female–female bulkhead (panel) adapter | 1 | 1/4″-36 thread, hex flange 8 mm AF (5/16″), nut and lock washer. About 12 mm below the panel. Panel range must include 2 mm. Goes into the hex pocket from the top; nut from below with an 8 mm nut driver through the open skirt. |
-| Coax jumper | 1 | **RG316** (or RG174), SMA-male right-angle to SMA-male right-angle, **10 cm** (8–15 cm works; longer just makes a bigger loop). Alternative: an SMA-female bulkhead pigtail with an SMA-male right-angle plug, RG316, 10 cm. |
+| SMA female–female bulkhead (panel) adapter | 1, if the jumper is male-to-male | 1/4″-36 thread, hex flange 8 mm AF (5/16″), nut and lock washer. About 12 mm below the panel. Panel range must include 2 mm. Goes into the hex pocket from the top; nut from below with an 8 mm nut driver through the open skirt. Not needed if you use a bulkhead pigtail. |
+| Coax jumper | 1 | **RG316** (or RG174), **SMA female bulkhead to SMA male, at least 6 in / 15 cm, straight or right-angle.** A BINGFU 6 in pigtail is print-proven in the v4.4 Option B mast. Alternative: SMA-male to SMA-male, 15–20 cm, straight or one right-angle end, plus the separate bulkhead above. Shorter than 6 in is not recommended on the v4.4 mast. |
 | M4 × 30 bolt + M4 nyloc nut | 2 | Mast ears to the column lugs. Ø4 clevis pins plus R-clips work if you want it tool-free. |
 | Zip ties (≤ 4 mm wide) or a velcro strap | 2 | Clamp the mast collar around the insert. |
 | SMA-male → BNC-female straight adapter | 1, if needed | About 20–25 mm. For the RH789 (BNC) or an NA-771-BNC. Screw it onto the bulkhead. |

@@ -28,11 +28,13 @@ Tent-stake holes in the pads take pegs ≤ 5 mm (Ø 5.5 mm holes). Stake all fou
 
 The load path is: antenna base → grip insert → collar → mast → conical seat on the guard rim + two M4 bolts through the lugs → column → hub. The radio's SMA only carries a short coax jumper.
 
-1. Fit the SMA female–female bulkhead into the mast deck from the top. The 8.3 mm AF hex pocket stops the flange turning. Put the nut on from below with an 8 mm nut driver through the open skirt.
-2. Screw the jumper's lower right-angle plug onto the radio, with the mast still off.
-3. Lower the mast onto the guard cup, feeding the upper plug up inside the cage, and let the loop out of the +x window. The 45° conical seat is self-centring.
+These steps are for the recommended v4.4 Option B open-front mast. Use an RG316 jumper at least 6 in / 15 cm, either an SMA female-bulkhead to SMA male pigtail or a male-to-male jumper plus a separate SMA female–female bulkhead. Straight or right-angle ends both work.
+
+1. If you are using a separate bulkhead (not a pigtail), fit the SMA female–female bulkhead into the mast deck from the top. The 8.3 mm AF hex pocket stops the flange turning. Put the nut on from below with an 8 mm nut driver through the open skirt. If you are using a bulkhead pigtail, fit its bulkhead end the same way.
+2. Screw the jumper's lower (male) plug onto the radio, with the mast still off. A right-angle plug, if you have one, should point out the open front.
+3. Lower the mast onto the guard cup. The 45° conical seat is self-centring. The open front lets you screw both jumper ends on in the open and leave the slack in a loop in the bay (bend radius 15 mm or more).
 4. Fit the two M4 × 30 bolts (and nyloc nuts) through the mast ears and the column lugs. The lug holes also work as lanyard points.
-5. Reach through the cage windows to tighten the upper plug onto the bulkhead. Route the jumper as a hairpin out of the +x window. The design bend radius is 13 mm (about 5× the cable OD).
+5. Tighten the upper connection onto the bulkhead if you have not already. You do not need to route a hairpin out a window on the v4.4 mast.
 6. Screw the antenna onto the bulkhead, or add the adapter first (BNC or SMA barrel — see the [parts list](bom.md)).
 7. Slide the matching TPU insert in, flange on top, and zip-tie (or velcro) the collar shut.
 
