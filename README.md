@@ -2,7 +2,7 @@
 
 **3D-printable RTL-SDR Blog V4 and Airspy Mini stands for ham radio and field SDR.**
 
-[![Latest release](https://img.shields.io/github/v/release/kamakauzy/sdroost?label=release)](https://github.com/kamakauzy/sdroost/releases/tag/v1.0)
+[![Latest release](https://img.shields.io/github/v/release/kamakauzy/sdroost?label=release)](https://github.com/kamakauzy/sdroost/releases/tag/v1.1)
 [![Models: CC BY-SA 4.0](https://img.shields.io/badge/models-CC%20BY--SA%204.0-lightgrey?logo=creativecommons)](LICENSE)
 [![Tools: MIT](https://img.shields.io/badge/tools-MIT-blue)](LICENSE)
 
@@ -80,7 +80,7 @@ Radios, antennas, and USB cables are not included. The full list, gram estimates
 4. Follow the **[assembly steps](docs/assembly.md)**.
 5. After the Field Roost comes off the bed, flex each latch tab a few times and swing each leg until the hinges move freely.
 
-A zip of the v1.0 STLs is on the [Releases](https://github.com/kamakauzy/sdroost/releases/tag/v1.0) page if you just want to print.
+A zip of the v1.1 STLs is on the [Releases](https://github.com/kamakauzy/sdroost/releases/tag/v1.1) page if you just want to print.
 
 ## Gallery
 
@@ -135,7 +135,7 @@ Designed around a Creality K2 Pro with a 0.4 mm nozzle, but any FDM printer that
 
 ### Where do I download the STLs?
 
-From the model folders in this repository, or grab [`sdroost-v1.0-stls.zip`](https://github.com/kamakauzy/sdroost/releases/download/v1.0/sdroost-v1.0-stls.zip) from the [v1.0 release](https://github.com/kamakauzy/sdroost/releases/tag/v1.0).
+From the model folders in this repository, or grab [`sdroost-v1.1-stls.zip`](https://github.com/kamakauzy/sdroost/releases/download/v1.1/sdroost-v1.1-stls.zip) from the [v1.1 release](https://github.com/kamakauzy/sdroost/releases/tag/v1.1).
 
 ## Docs
 
